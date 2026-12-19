@@ -1,0 +1,4 @@
+prediction_history.csv
+student_model.pk1
+__pycache__/
+*.pyc
