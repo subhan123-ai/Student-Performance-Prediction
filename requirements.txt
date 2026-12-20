@@ -1,0 +1,4 @@
+Pandas 
+Scikit_learn
+Streamlit
+Numpy
