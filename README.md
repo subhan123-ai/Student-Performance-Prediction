@@ -1,23 +1,58 @@
-# Student Performance Prediction
+# 🎓 Student Performance Prediction
 
-##Project Description
-This project predict student performance using Machine Learning.
+A Machine Learning project that predicts student performance using student-related data.
 
-## Technologies Used
+## 📌 Project Overview
+
+The purpose of this project is to use Machine Learning to predict student performance based on different academic factors.
+
+## 🛠️ Technologies Used
+
 - Python
 - Pandas
 - Scikit-learn
 - Streamlit
 
-## Project Files
-- app.py
-- train_model.py
-- dataset/student_data.csv
-- .gitignore
+## 📂 Project Structure
 
-## How to Run
-1.Install the required libraries.
-2.Open CMD in the project folder.
-3.Run:
+```text
+Student_Performance_Project/
+│
+├── app.py
+├── train_model.py
+├── dataset/
+│   └── student_data.csv
+├── .gitignore
+└── README.md
+```
 
+## ⚙️ Features
+
+- Student data processing
+- Machine Learning model training
+- Student performance prediction
+- Interactive Streamlit interface
+
+## 🚀 How to Run
+
+### 1. Install Required Libraries
+
+```bash
+pip install pandas scikit-learn streamlit
+```
+
+### 2. Run the Application
+
+```bash
 streamlit run app.py
+```
+
+## 🎯 Project Goal
+
+To understand how Machine Learning can be used to analyze student data and predict academic performance.
+
+## 👨‍💻 Author
+
+GitHub: [subhan123-ai](https://github.com/subhan123-ai)
+
+
