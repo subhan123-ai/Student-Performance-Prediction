@@ -50,6 +50,8 @@ streamlit run app.py
 ## 🎯 Project Goal
 
 To understand how Machine Learning can be used to analyze student data and predict academic performance.
+## Live Demo
+[Click here to use Student Performance Prediction App](https://student-performance-prediction-aqj97g5xuexdqqm9hv4jgq.streamlit.app/)
 
 ## 👨‍💻 Author
 
